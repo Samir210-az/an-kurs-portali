@@ -26,10 +26,9 @@ for (const [code, cfg] of Object.entries(langs)) {
   html = html.replace(/(<meta name="description" content=")[^"]*(")/, `$1${cfg.description}$2`);
   html = html.split(`${AZ_CENTER} loqosu`).join(cfg.centerLogoAlt);
   html = html.split(AZ_CENTER).join(cfg.center);
-  html = html.split('Nahidə Axundova').join(cfg.author);
 
   html = html.replace(
-    /(href|src)="(logo\.png|manifest\.json|apple-touch-icon\.png|nahide-axundova\.jpg|terms\.html|privacy\.html)"/g,
+    /(href|src)="(logo\.png|manifest\.json|apple-touch-icon\.png|terms\.html|privacy\.html)"/g,
     '$1="../$2"'
   );
 
