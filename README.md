@@ -1,6 +1,6 @@
 # an-kurs-portali
 
-AN Psixoloji Dəstək və Reabilitasiya Mərkəzi — Vahid Kurs Portalı.
+SECURITY GROUP — Vahid Kurs Portalı.
 
 Portal və bütün kurslar bir Vercel layihəsində işləyir. Kurs səhifələri açıq
 fayl kimi verilmir: hər sorğuda `api/content.js` sessiyanı və müştərinin həmin

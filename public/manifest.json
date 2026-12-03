@@ -1,7 +1,7 @@
 {
   "name": "AN Kurs Portalı",
   "short_name": "KP",
-  "description": "AN Psixoloji Dəstək və Reabilitasiya Mərkəzi — Kurs Portalı",
+  "description": "Kurs Portalı",
   "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",

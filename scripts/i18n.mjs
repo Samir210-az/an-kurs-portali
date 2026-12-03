@@ -2,23 +2,19 @@
 // Açar sətir səhifədə tam olduğu kimi tapılmalıdır, tapılmasa build dayanır.
 // Admin paneli və WhatsApp-a gedən mesaj AZ qalır (yalnız admin və AN komandası oxuyur).
 
-const CENTER = 'AN Psixoloji Dəstək və Reabilitasiya Mərkəzi';
+const CENTER = 'SECURITY GROUP';
 
 export const langs = {
   en: {
     htmlLang: 'en',
-    center: 'AN Psychological Support and Rehabilitation Center',
-    centerLogoAlt: 'AN Psychological Support and Rehabilitation Center logo',
-    author: 'Nahida Akhundova',
-    description: 'AN Psychological Support and Rehabilitation Center — sign in to the professional course portal.',
+    center: 'SECURITY GROUP',
+    centerLogoAlt: 'SECURITY GROUP logo',
+    description: 'sign in to the professional course portal.',
     pairs: [
       ['Böyümə və inkişaf<br>yolunda peşəkar dəstək', 'Professional support<br>for growth and development'],
       ['Psixoloq, loqoped, erqoterapevt və psixopedaqoqların peşəkar inkişafı üçün hazırlanmış kurslar. Hər proqram real seans strukturu, klinik ssenarilər və dərhal tətbiq oluna bilən texnikalar üzərində qurulub — nəzəriyyə deyil, kabinetdə işə yarayan bilik.', 'Courses built for the professional development of psychologists, speech therapists, occupational therapists and psycho-pedagogues. Every program is built around real session structure, clinical scenarios and techniques you can apply immediately — not theory, but knowledge that works in the therapy room.'],
       ['    Kurslara giriş\n', '    Access courses\n'],
       ['<span>Aşağı sürüşdürün</span>', '<span>Scroll down</span>'],
-      ['AN Psixoloji Dəstək və Reabilitasiya Mərkəzinin təsisçisi və direktoru · Klinik Psixoloq · 18 illik təcrübə', 'Founder & Director of the AN Psychological Support and Rehabilitation Center · Clinical Psychologist · 18 years of experience'],
-      ['Bu kurslar AN Psixoloji Dəstək və Reabilitasiya Mərkəzinin təsisçisi və direktoru Nahidə Axundovanın 18 illik təcrübəsinə əsaslanaraq hazırlanıb, beynəlxalq normativlərə cavab verir. Hər modul real seanslar və konkret faktlar üzərində qurulub — kiminsə susduğu, kiminsə etiraz etdiyi, kiminsə addım-addım irəlilədiyi anlar. Nəzəriyyə deyil, kabinetdə baş verən həqiqi proses.', 'These courses are built on the 18 years of clinical experience of Nahida Akhundova, founder and director of the AN Psychological Support and Rehabilitation Center, and meet international standards. Every module is built around real sessions and concrete cases — the moments where someone goes silent, someone pushes back, someone moves forward step by step. Not theory — the actual process that happens in the therapy room.'],
-      ['🎓 Kursu bitirənlərə rəsmi sertifikat təqdim olunur', '🎓 A certificate is issued upon completion'],
       ['>Proqramlarımız<', '>Our Programs<'],
       ['<h2>Mövcud kurslar</h2>', '<h2>Available courses</h2>'],
       ['<div class="chip-empty">Yüklənir...</div>', '<div class="chip-empty">Loading...</div>'],
@@ -60,18 +56,14 @@ export const langs = {
   },
   ru: {
     htmlLang: 'ru',
-    center: 'Центр психологической поддержки и реабилитации AN',
-    centerLogoAlt: 'Логотип Центра психологической поддержки и реабилитации AN',
-    author: 'Нахида Ахундова',
-    description: 'Центр психологической поддержки и реабилитации AN — вход на портал профессиональных курсов.',
+    center: 'SECURITY GROUP',
+    centerLogoAlt: 'Логотип SECURITY GROUP',
+    description: 'вход на портал профессиональных курсов.',
     pairs: [
       ['Böyümə və inkişaf<br>yolunda peşəkar dəstək', 'Профессиональная поддержка<br>на пути роста и развития'],
       ['Psixoloq, loqoped, erqoterapevt və psixopedaqoqların peşəkar inkişafı üçün hazırlanmış kurslar. Hər proqram real seans strukturu, klinik ssenarilər və dərhal tətbiq oluna bilən texnikalar üzərində qurulub — nəzəriyyə deyil, kabinetdə işə yarayan bilik.', 'Курсы для профессионального развития психологов, логопедов, эрготерапевтов и психопедагогов. Каждая программа построена на реальной структуре сессий, клинических сценариях и техниках, применимых сразу — не теория, а знания, которые работают в кабинете.'],
       ['    Kurslara giriş\n', '    Войти в курсы\n'],
       ['<span>Aşağı sürüşdürün</span>', '<span>Прокрутите вниз</span>'],
-      ['AN Psixoloji Dəstək və Reabilitasiya Mərkəzinin təsisçisi və direktoru · Klinik Psixoloq · 18 illik təcrübə', 'Основатель и директор Центра психологической поддержки и реабилитации AN · Клинический психолог · 18 лет опыта'],
-      ['Bu kurslar AN Psixoloji Dəstək və Reabilitasiya Mərkəzinin təsisçisi və direktoru Nahidə Axundovanın 18 illik təcrübəsinə əsaslanaraq hazırlanıb, beynəlxalq normativlərə cavab verir. Hər modul real seanslar və konkret faktlar üzərində qurulub — kiminsə susduğu, kiminsə etiraz etdiyi, kiminsə addım-addım irəlilədiyi anlar. Nəzəriyyə deyil, kabinetdə baş verən həqiqi proses.', 'Эти курсы основаны на 18-летнем клиническом опыте Нахиды Ахундовой, основателя и директора Центра психологической поддержки и реабилитации AN, и соответствуют международным стандартам. Каждый модуль построен на реальных сессиях и конкретных случаях — моменты, когда кто-то замолкал, кто-то возражал, кто-то продвигался шаг за шагом. Не теория — реальный процесс, происходящий в кабинете.'],
-      ['🎓 Kursu bitirənlərə rəsmi sertifikat təqdim olunur', '🎓 По завершении курса выдаётся официальный сертификат'],
       ['>Proqramlarımız<', '>Наши программы<'],
       ['<h2>Mövcud kurslar</h2>', '<h2>Доступные курсы</h2>'],
       ['<div class="chip-empty">Yüklənir...</div>', '<div class="chip-empty">Загрузка...</div>'],
@@ -113,18 +105,14 @@ export const langs = {
   },
   tr: {
     htmlLang: 'tr',
-    center: 'AN Psikolojik Destek ve Rehabilitasyon Merkezi',
-    centerLogoAlt: 'AN Psikolojik Destek ve Rehabilitasyon Merkezi logosu',
-    author: 'Nahide Ahundova',
-    description: 'AN Psikolojik Destek ve Rehabilitasyon Merkezi — profesyonel kurs portalına giriş.',
+    center: 'SECURITY GROUP',
+    centerLogoAlt: 'SECURITY GROUP logosu',
+    description: 'profesyonel kurs portalına giriş.',
     pairs: [
       ['Böyümə və inkişaf<br>yolunda peşəkar dəstək', 'Büyüme ve gelişim<br>yolunda profesyonel destek'],
       ['Psixoloq, loqoped, erqoterapevt və psixopedaqoqların peşəkar inkişafı üçün hazırlanmış kurslar. Hər proqram real seans strukturu, klinik ssenarilər və dərhal tətbiq oluna bilən texnikalar üzərində qurulub — nəzəriyyə deyil, kabinetdə işə yarayan bilik.', 'Psikologların, dil ve konuşma terapistlerinin, ergoterapistlerin ve psikopedagogların mesleki gelişimi için hazırlanmış kurslar. Her program gerçek seans yapısı, klinik senaryolar ve hemen uygulanabilir tekniklere dayanır — teori değil, kabinde işe yarayan bilgi.'],
       ['    Kurslara giriş\n', '    Kurslara giriş\n'],
       ['<span>Aşağı sürüşdürün</span>', '<span>Aşağı kaydırın</span>'],
-      ['AN Psixoloji Dəstək və Reabilitasiya Mərkəzinin təsisçisi və direktoru · Klinik Psixoloq · 18 illik təcrübə', 'AN Psikolojik Destek ve Rehabilitasyon Merkezi\'nin kurucusu ve direktörü · Klinik Psikolog · 18 yıllık deneyim'],
-      ['Bu kurslar AN Psixoloji Dəstək və Reabilitasiya Mərkəzinin təsisçisi və direktoru Nahidə Axundovanın 18 illik təcrübəsinə əsaslanaraq hazırlanıb, beynəlxalq normativlərə cavab verir. Hər modul real seanslar və konkret faktlar üzərində qurulub — kiminsə susduğu, kiminsə etiraz etdiyi, kiminsə addım-addım irəlilədiyi anlar. Nəzəriyyə deyil, kabinetdə baş verən həqiqi proses.', 'Bu kurslar, AN Psikolojik Destek ve Rehabilitasyon Merkezi\'nin kurucusu ve direktörü Nahide Ahundova\'nın 18 yıllık klinik deneyimine dayanarak hazırlanmış olup uluslararası standartlara uygundur. Her modül gerçek seanslar ve somut vakalar üzerine kurulu — birinin sustuğu, birinin itiraz ettiği, birinin adım adım ilerlediği anlar. Teori değil, kabinde yaşanan gerçek süreç.'],
-      ['🎓 Kursu bitirənlərə rəsmi sertifikat təqdim olunur', '🎓 Kursu tamamlayanlara resmi sertifika verilir'],
       ['>Proqramlarımız<', '>Programlarımız<'],
       ['<h2>Mövcud kurslar</h2>', '<h2>Mevcut kurslar</h2>'],
       ['<div class="chip-empty">Yüklənir...</div>', '<div class="chip-empty">Yükleniyor...</div>'],
